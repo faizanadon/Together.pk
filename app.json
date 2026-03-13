@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Together.pk",
+    "slug": "together-pk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D0A7A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.togetherpk.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow Together.pk to access your photo library to upload event cover images.",
+        "NSCameraUsageDescription": "Allow Together.pk to access your camera."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D0A7A"
+      },
+      "package": "com.togetherpk.app",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#5B21B6",
+          "sounds": []
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "expo-router",
+      "expo-font"
+    ],
+    "scheme": "together-pk",
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
