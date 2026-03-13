@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Together.pk",
-    "slug": "together-pk",
+    "slug": "togetherpk",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -58,8 +58,12 @@
     "scheme": "together-pk",
     "extra": {
       "eas": {
-        "projectId": "YOUR_EAS_PROJECT_ID"
+        "projectId": "f9b7c39e-3a43-4b3f-89a3-f721cb91060f"
+      },
+      "router": {
+        "origin": false
       }
-    }
+    },
+    "owner": "faiznnawazs-organization"
   }
 }
