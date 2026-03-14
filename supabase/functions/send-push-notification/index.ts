@@ -34,8 +34,8 @@ Deno.serve(async (req: Request) => {
 
   try {
     const supabaseClient = createClient(
-      Deno.env.get('SUPABASE_URL')!,
-      Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!
+      Deno.env.get('https://zbdcfjrzqsgyxumdxcuq.supabase.co')!,
+      Deno.env.get('eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpiZGNmanJ6cXNneXh1bWR4Y3VxIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MzQ0NTY1OCwiZXhwIjoyMDg5MDIxNjU4fQ.LKS0ypKozC1GUKzxv1zh-WaoyooAkN2eCKTN0lF7PeI')!
     );
 
     const { title, body, targetType, targetEventId }: RequestBody = await req.json();

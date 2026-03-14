@@ -16,7 +16,8 @@
       "bundleIdentifier": "com.togetherpk.app",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "Allow Together.pk to access your photo library to upload event cover images.",
-        "NSCameraUsageDescription": "Allow Together.pk to access your camera."
+        "NSCameraUsageDescription": "Allow Together.pk to access your camera.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
